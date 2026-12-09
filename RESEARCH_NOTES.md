@@ -60,7 +60,7 @@ In particular, mp-ripALM, accelerated Jacobi, symmetric matrix factorization, an
 
 | Paper | Core idea informing its placement |
 | --- | --- |
-| [OptimAI](https://arxiv.org/abs/2504.16918) | Collaborating LLM agents formulate, code, debug, and solve optimization problems expressed in natural language. |
+| [OptimAI](https://www.global-sci.com/jml/article/view/24862) | Collaborating LLM agents formulate, code, debug, and solve optimization problems expressed in natural language. |
 | [Learning penalty parameters](https://arxiv.org/abs/2409.17320) | Learn penalty choices to accelerate multi-block constrained optimization. |
 | [Fast and certifiable trajectory optimization / STROM](https://arxiv.org/abs/2406.05846) | Sparse semidefinite relaxations and GPU computation provide trajectories with optimality certificates. |
 | [Symbolic structures in PDEs with LLMs](https://arxiv.org/abs/2503.09986) | Use LLMs to identify interpretable symbolic structure in differential equations. |
@@ -96,7 +96,7 @@ SVGs are schematics, examples, or an analytical illustration; their types and so
 | [2311.06448](https://arxiv.org/abs/2311.06448) | `images/research/sparse-transport.svg` | Method schematic. The matrix shows an illustrative sparsity pattern, not a measured transport plan. [Paper](https://arxiv.org/abs/2311.06448) |
 | [2311.01976](https://arxiv.org/abs/2311.01976) | `images/research/cipalm-transport.png` | Paper result. Left: λ₁ = λ₂ = 0. Right: λ₁ = λ₂ = 1. Regularization changes the structure of the transport plan. [Fig. 2, solution panels](https://arxiv.org/abs/2311.01976) |
 | [2011.14312](https://arxiv.org/abs/2011.14312) | `images/research/ieppa-gurobi-comparison.png` | Original runtime comparison for 3-marginal capacity-constrained optimal transport, n1 = n2 = n3 = n, n = 50 × id (50–500). The adjacent accuracy table reports iEPPA primal feasibility residuals near 10⁻⁶ and Gurobi residuals near 10⁻¹³–10⁻¹². This is a comparison at different achieved accuracies, not a matched-accuracy benchmark. Gurobi 9.5.1 uses the barrier method with presolve and crossover disabled; iEPPA uses a KKT stopping threshold of 10⁻⁵. Both run on the same CPU workstation. [Fig. 2, right; Sections 4 and 4.2](https://arxiv.org/abs/2011.14312) |
-| [2504.16918](https://arxiv.org/abs/2504.16918) | `images/research/optimai-agents.svg` | Method schematic. Simplified architecture based on Fig. 1: structured roles and iterative debugging turn descriptions into executable solutions. [Fig. 1](https://arxiv.org/abs/2504.16918) |
+| [2504.16918](https://www.global-sci.com/jml/article/view/24862) | `images/research/optimai-agents.svg` | Method schematic. Simplified architecture based on Fig. 1: structured roles and iterative debugging turn descriptions into executable solutions. [Fig. 1](https://www.global-sci.com/jml/article/view/24862) |
 | [2409.17320](https://arxiv.org/abs/2409.17320) | `images/research/learned-penalties.png` | Paper result. Lasso example, m = 10 and n = 20: log-normalized MSE versus iterations. LMPALM uses learned penalties. [Fig. 1, first panel](https://arxiv.org/abs/2409.17320) |
 | [2406.05846](https://arxiv.org/abs/2406.05846) | `images/research/strom-trajectories.png` | Paper result. Car back-in trajectories. Across the paper’s five benchmarks, certified suboptimality is below 1%. [Fig. 5, bottom](https://arxiv.org/abs/2406.05846) |
 | [2503.09986](https://arxiv.org/abs/2503.09986) | `images/research/symbolic-pde.svg` | Method schematic. A simplified view of operator prediction guiding symbolic solution construction. [Paper](https://arxiv.org/abs/2503.09986) |
@@ -152,7 +152,7 @@ Five PDFs do not list author keywords: PINS, Gromov–Wasserstein, OptimAI, STRO
 | [2409.18392](https://arxiv.org/abs/2409.18392) | `liang2024pnod.pdf` | 1 | Author keywords |
 | [2605.04175](https://arxiv.org/abs/2605.04175) | `liang2026provably.pdf` | 1 | Topics from abstract |
 | [2503.09986](https://arxiv.org/abs/2503.09986) | `bhatnagar2025equations.pdf` | 1 | Author keywords |
-| [2504.16918](https://arxiv.org/abs/2504.16918) | `thind2025optimai.pdf` | 1 | Topics from abstract |
+| [2504.16918](https://www.global-sci.com/jml/article/view/24862) | `thind2025optimai.pdf` | 1 | Topics from abstract |
 | [2409.17320](https://arxiv.org/abs/2409.17320) | `liang2024accelerating.pdf` | 1 | Author keywords |
 | [2406.05846](https://arxiv.org/abs/2406.05846) | `kang2026fast.pdf` | 1 | Topics from abstract |
 | [2407.03294](https://arxiv.org/abs/2407.03294) | `liang2025newvem.pdf` | 1 | Author keywords |
