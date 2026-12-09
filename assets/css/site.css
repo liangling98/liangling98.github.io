@@ -80,9 +80,8 @@ li { padding-left: .2rem; margin-bottom: .65rem; }
 .profile-bio { margin-top: 1.25rem; }
 .profile-bio p { margin-bottom: .85rem; }
 .profile-bio p:last-child { margin-bottom: 0; }
-.profile-links { display: flex; flex-wrap: wrap; gap: .5rem .7rem; margin-top: 1rem; font-size: .9375rem; }
-.profile-links a { padding: .3rem .7rem; border: 1px solid var(--accent-border); border-radius: 5px; background: #fff; text-decoration: none; }
-.profile-links a:last-child { color: var(--teal); border-color: var(--teal-border); }
+.profile-links { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: 1rem; }
+.profile-links a { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 5px; }
 .profile-links a:hover { background: var(--soft); }
 .section-grid { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 2.5rem; padding-bottom: 2rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
 .section-grid:last-child { border-bottom: 0; padding-bottom: 0; }
